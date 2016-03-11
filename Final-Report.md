@@ -1,6 +1,3 @@
-# How system works
- I would like to begin this wiki page to talk about how my system works. 
-
 # How to operate the system 
 To operate this system the first step that you need to do is reference my schematic design and wire up the circuit. Next, go to the code section of this github page and download the code provided. Upload it into the Arduino IDE and use a USB cable to upload the software.
 
